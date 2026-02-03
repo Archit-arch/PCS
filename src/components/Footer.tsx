@@ -92,7 +92,9 @@ const Footer = () => {
         <div className="border-t border-primary-foreground/20 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-primary-foreground/60">
             © {new Date().getFullYear()} PCS Engineering. All rights reserved.
+            
           </p>
+          <p>Developed by Archit</p>
           <p className="text-sm text-primary-foreground/60">
             Designed for a sustainable future
           </p>

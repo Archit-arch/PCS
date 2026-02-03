@@ -9,7 +9,7 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
+      setIsScrolled(window.scrollY > 30);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
@@ -25,76 +25,96 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-card/95 backdrop-blur-md shadow-soft"
-          : "bg-transparent"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300
+  ${
+    isScrolled
+      ? "bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700 shadow-lg"
+      : "bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700"
+  }`}
     >
-      <div className="container-custom mx-auto px-4 md:px-8">
-        <div className="flex items-center justify-between h-20">
+      {/* Main Navbar */}
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="flex items-center justify-between h-28">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3">
-            <img src={logo} alt="PCS Engineering" className="h-14 w-auto" />
+          <a href="#" className="flex items-center">
+            <img
+              src={logo}
+              alt="PCS Engineering"
+              className="h-24 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-8">
+          <div className="hidden lg:flex items-center gap-12">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="font-medium text-foreground/80 hover:text-primary transition-colors"
+                className="text-lg font-bold text-white hover:text-yellow-400 transition-colors"
               >
                 {link.label}
               </a>
             ))}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden lg:flex items-center gap-4">
-            <a href="tel:0120-4355838" className="flex items-center gap-2 text-primary font-semibold">
-              <Phone className="h-4 w-4" />
+          {/* Phone + CTA */}
+          <div className="hidden lg:flex items-center gap-6">
+            <a
+              href="tel:0120-4355838"
+              className="flex items-center gap-2 text-white font-bold text-lg"
+            >
+              <Phone className="h-5 w-5" />
               0120-4355838
             </a>
-            <Button asChild>
+
+            <Button
+              asChild
+              className="bg-yellow-400 text-blue-900 font-bold px-6 py-3 text-lg hover:bg-yellow-300"
+            >
               <a href="#contact">Get Quote</a>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2 text-foreground"
+            className="lg:hidden text-white"
             onClick={() => setIsOpen(!isOpen)}
             aria-label="Toggle menu"
           >
-            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            {isOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
           </button>
         </div>
+      </div>
 
-        {/* Mobile Menu */}
-        {isOpen && (
-          <div className="lg:hidden py-4 bg-card rounded-lg shadow-card mt-2 animate-fade-in">
-            <div className="flex flex-col gap-2 px-4">
-              {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  className="py-3 px-4 font-medium text-foreground/80 hover:text-primary hover:bg-secondary rounded-lg transition-colors"
-                  onClick={() => setIsOpen(false)}
-                >
-                  {link.label}
-                </a>
-              ))}
-              <div className="pt-4 border-t border-border mt-2">
-                <Button className="w-full" asChild>
-                  <a href="#contact">Get Quote</a>
-                </Button>
-              </div>
+      {/* 🔥 BLUE DIVIDER */}
+      <div className="w-full h-3 bg-blue-100"></div>
+
+      {/* Mobile Menu */}
+      {isOpen && (
+        <div className="lg:hidden bg-blue-900 shadow-lg">
+          <div className="flex flex-col gap-4 px-6 py-6">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-lg font-bold text-white hover:text-yellow-400"
+                onClick={() => setIsOpen(false)}
+              >
+                {link.label}
+              </a>
+            ))}
+
+            <div className="pt-4 border-t border-blue-700">
+              <Button
+                className="w-full bg-yellow-400 text-blue-900 font-bold text-lg"
+                asChild
+              >
+                <a href="#contact">Get Quote</a>
+              </Button>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </nav>
   );
 };

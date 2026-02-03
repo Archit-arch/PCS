@@ -34,7 +34,7 @@ const About = () => {
           <div>
             <span className="inline-block text-sm font-semibold text-primary uppercase tracking-wider mb-3">
               About Us
-            </span>
+            </span>  
             <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-6">
               Engineering Excellence in{" "}
               <span className="text-accent">Renewable Energy</span>

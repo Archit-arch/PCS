@@ -1,4 +1,5 @@
 import { Sun, BarChart3, Zap, Users, Droplet, Gauge } from "lucide-react";
+import ServicesCarousel from "@/components/ServicesCarousel";
 
 const Services = () => {
   const solarServices = [
@@ -70,6 +71,9 @@ const Services = () => {
             </div>
           ))}
         </div>
+        
+        <ServicesCarousel />
+      
 
         {/* Pump Solutions */}
         <div className="bg-primary/5 rounded-3xl p-8 md:p-12">

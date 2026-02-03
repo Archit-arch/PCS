@@ -6,7 +6,7 @@ const MissionVision = () => {
       <div className="container-custom mx-auto">
         <div className="grid md:grid-cols-2 gap-8">
           {/* Mission */}
-          <div className="bg-card rounded-3xl p-8 md:p-10 shadow-card card-hover relative overflow-hidden group">
+          <div className="bg-card rounded-3xl p-8 md:p-10 shadow-card card-hover relative overflow-hidden group border-4 border-primary/50">
             <div className="absolute top-0 right-0 w-48 h-48 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
             
             <div className="relative">
@@ -42,7 +42,7 @@ const MissionVision = () => {
           </div>
 
           {/* Vision */}
-          <div className="bg-gradient-to-br from-primary to-primary/80 rounded-3xl p-8 md:p-10 shadow-elevated card-hover relative overflow-hidden group">
+          <div className="bg-gradient-to-br from-primary to-primary/80 rounded-3xl p-8 md:p-10 shadow-elevated card-hover relative overflow-hidden group border-4 border-secondary/50">
             <div className="absolute top-0 right-0 w-48 h-48 bg-accent/10 rounded-full -translate-y-1/2 translate-x-1/2 group-hover:scale-150 transition-transform duration-500" />
             
             <div className="relative">

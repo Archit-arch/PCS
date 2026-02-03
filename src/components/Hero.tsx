@@ -30,8 +30,8 @@ const Hero = () => {
 
           {/* Heading */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-primary-foreground leading-tight mb-6 animate-fade-up delay-100">
-            Solar Power Engineering
-            <span className="block text-accent">&amp; Consultancy</span>
+            PCS 
+            <span className="block text-accent">Engineering</span>
           </h1>
 
           {/* Description */}
@@ -54,13 +54,7 @@ const Hero = () => {
 
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-6 mt-12 pt-8 border-t border-primary-foreground/20 animate-fade-up delay-400">
-            <div>
-              <div className="flex items-center gap-2 mb-1">
-                <Zap className="h-5 w-5 text-accent" />
-                <span className="text-2xl md:text-3xl font-bold text-primary-foreground">100+</span>
-              </div>
-              <p className="text-sm text-primary-foreground/70">Projects Delivered</p>
-            </div>
+
             <div>
               <div className="flex items-center gap-2 mb-1">
                 <Sun className="h-5 w-5 text-accent" />
