@@ -1,4 +1,4 @@
-import { CheckCircle, Leaf, Settings, Users } from "lucide-react";
+import { CheckCircle, Leaf, Settings, Users, Droplet } from "lucide-react";
 
 const About = () => {
   const features = [
@@ -16,6 +16,11 @@ const About = () => {
       icon: Users,
       title: "Industry Partnerships",
       description: "Partnering with industries, institutions, and infrastructure projects.",
+    },
+    {
+      icon: Droplet,
+      title: "Pumping Solutions",
+      description: "Specialized in comprehensive pumping solutions and techical support.",
     },
   ];
 

@@ -47,7 +47,7 @@ const Services = () => {
             Our Services
           </span>
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-            Comprehensive Energy Solutions
+            Comprehensive Solar Energy Solutions
           </h2>
           <p className="text-muted-foreground">
             From solar power engineering to pumping solutions, we provide end-to-end technical services for your energy needs.
